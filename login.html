@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sistema AJ - Login</title>
+
+  <!-- Fontes -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+  <div class="login-box">
+    <div class="login-icon">
+      👤
+    </div>
+
+    <h1>Sistema AJ</h1>
+
+    <form id="loginForm">
+      <div class="input-group">
+        <span>👤</span>
+        <input type="text" id="usuario" placeholder="Usuário" required>
+      </div>
+
+      <div class="input-group">
+        <span>🔒</span>
+        <input type="password" id="senha" placeholder="Senha ou código secreto">
+      </div>
+
+      <button onclick="fazerLogin()">Entrar</button>
+
+      <p id="erro" class="erro"></p>
+    </form>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

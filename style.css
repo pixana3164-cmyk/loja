@@ -1,0 +1,355 @@
+:root {
+  --bg: #f3f4f2;
+  --card: #ffffff;
+  --primary: #2e7d32;   /* verde */
+  --secondary: #c8d5c0; /* verde claro */
+  --accent: #f1ede7;    /* bege */
+  --text: #2b2b2b;
+  --border: #dcdcdc;
+}
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  height: 100vh;
+}
+
+/* APP */
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  background: #231c12;
+  color: rgb(231, 199, 135);
+  padding: 25px;
+}
+
+.sidebar h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-weight: 600;
+}
+
+.sidebar button {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 6px;
+  text-align: left;
+}
+
+.sidebar button:hover {
+  background: rgba(255,255,255,0.15);
+}
+
+/* CONTEÚDO */
+.content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+/* ABAS */
+.aba {
+  display: none;
+  min-height: 100%;
+}
+
+.aba.ativa {
+  display: block;
+}
+
+/* CARDS */
+.card {
+  background: var(--card);
+  border-radius: 10px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  margin-bottom: 15px;
+}
+
+/* STATUS CAIXA */
+.status-caixa {
+  display: flex;
+  gap: 20px;
+  background: var(--accent);
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* PDV */
+.pdv {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 25px;
+}
+
+/* ESQUERDA / DIREITA */
+.pdv-esquerda,
+.pdv-direita {
+  background: rgb(224, 206, 160);
+  border-radius: 8px;
+  padding: 15px;
+  border: 1px solid var(--border);
+}
+
+/* LABELS */
+label {
+  font-size: 13px;
+  color: #393323;
+}
+
+/* INPUTS */
+input, select {
+  width: 100%;
+  padding: 9px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  margin-top: 4px;
+}
+
+input:focus, select:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+/* BOTÕES */
+button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.btn-vermelho {
+  background: #c62828;
+}
+
+/* TABELAS (APROVEITA ESPAÇO) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: rgb(197, 244, 179);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+th {
+  background: var(--secondary);
+  padding: 10px;
+  text-align: left;
+  font-size: 13px;
+}
+
+td {
+  padding: 8px;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+}
+
+/* ESTOQUE */
+.estoque-topo {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.estoque-topo input {
+  flex: 1;
+}
+
+.estoque-tabela {
+  width: 100%;
+  background: white;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+/* RELATÓRIO */
+.relatorio-resumo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 15px;
+}
+
+.valor {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--primary);
+}
+
+/* TOTAL CAIXA */
+.total-caixa {
+  font-size: 26px;
+  font-weight: bold;
+  color: var(--primary);
+  text-align: right;
+}
+
+/* ALERTAS */
+.alerta-vermelho { background: #f8d7da; }
+.alerta-amarelo { background: #fff3cd; }
+.alerta-laranja { background: #ffe5cc; }
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .pdv {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+}
+/* FUNDO */
+.login-body {
+  height: 100vh;
+  background: linear-gradient(180deg, #d3a868, #e7ddcf);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+}
+
+/* CAIXA LOGIN */
+.login-box {
+  background: #ecd89f00;
+  width: 360px;
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+  text-align: center;
+}
+/* LOGO */
+.login-logo {
+  font-size: 36px;
+  font-weight: bold;
+  color: #948c8c;
+  margin-bottom: 10px;
+}
+
+/* TITULO */
+.login-box h2 {
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* INPUTS */
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+  background: transparent;
+}
+
+/* BOTÃO */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #7aa37a;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.login-btn:hover {
+  background: #6b926b;
+}
+
+/* ERRO */
+.erro {
+  color: #c62828;
+  font-size: 14px;
+  margin-top: 10px;
+}
+.produto-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 por linha */
+  gap: 15px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: #555;
+}
+
+.form-group input {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.alerta-vermelho {
+  background: #f22e3e;
+}
+
+.alerta-laranja {
+  background: #ee9453;
+}
+
+.alerta-amarelo {
+  background: #fac517;
+}
+
+.linha-normal {
+  background: #f5f5f5;
+}
+.login-body {
+  background: linear-gradient(180deg, #eecd8b, #9b8560);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-box {
+  background: #b99870;
+  padding: 40px;
+  border-radius: 16px;
+  width: 360px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
